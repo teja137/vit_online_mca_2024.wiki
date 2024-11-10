@@ -1,4 +1,4 @@
-<img width="842" alt="pngwing com" src="https://github.com/user-attachments/assets/0fbeabc9-fc87-4c04-9123-3f15c82f28f6">
+<img width="200" alt="pngwing com" src="https://github.com/user-attachments/assets/0fbeabc9-fc87-4c04-9123-3f15c82f28f6">
 
 
 VIT online MCA program - Batch 2024 August
