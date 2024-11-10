@@ -10,8 +10,3 @@
 
 
 ![dsdf](https://github.com/user-attachments/assets/6a851e9f-e5be-4229-930a-f9a56144fc5a)
-
-# Credits
-
-#### Thank you for your invaluable contribution in creating and sharing the Notes for all subjects
-### [Devendra (Kyouma)](https://github.com/Kyouma-07)
