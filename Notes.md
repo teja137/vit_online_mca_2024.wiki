@@ -1,3 +1,3 @@
-[Python](Python Notes)
+[Python](Python)
 
 [Database Systems](Database System Notes)
