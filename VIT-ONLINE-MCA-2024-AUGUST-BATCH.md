@@ -1,5 +1,7 @@
-[Python](python_notes)
+# Notes
 
-[Database Systems](database_system_notes)
+## [Python](python_notes)
 
-[Discrete Mathematical Structures](discrete_mathematical_structures)
+## [Database Systems](database_system_notes)
+
+## [Discrete Mathematical Structures](discrete_mathematical_structures)
