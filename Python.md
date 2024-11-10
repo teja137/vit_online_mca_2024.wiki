@@ -1,4 +1,4 @@
-[1. Python Programming - Introduction to programming..pdf](https://github.com/user-attachments/files/17692622/1.Python.Programming.-.Introduction.to.programming.pdf)
+[1. Python Programming - Introduction to programming.pdf](https://github.com/user-attachments/files/17692622/1.Python.Programming.-.Introduction.to.programming.pdf)
 
 [2. Python Programming - Python Fundamentals.pdf](https://github.com/user-attachments/files/17692623/2.Python.Programming.-.Python.Fundamentals.pdf)
 
