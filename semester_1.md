@@ -1,4 +1,4 @@
-# Notes
+### Notes
 
 ## [Python](python_notes)
 
