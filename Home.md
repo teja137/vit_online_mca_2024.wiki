@@ -1,4 +1,4 @@
-VIT online MCA program - Batch 2024 August
+### VIT ONLINE MCA 2024 AUGUST
 
 # Semester 1 Notes
 
