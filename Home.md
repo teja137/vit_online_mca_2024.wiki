@@ -1,6 +1,7 @@
-VIT online MCA program - Batch 2024 August
+<img width="842" alt="pngwing com" src="https://github.com/user-attachments/assets/0fbeabc9-fc87-4c04-9123-3f15c82f28f6">
 
-![download (7)](https://github.com/user-attachments/assets/2adb573d-fed4-4b0b-acca-57214a3ea7c8)
+
+VIT online MCA program - Batch 2024 August
 
 
 
