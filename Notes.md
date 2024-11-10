@@ -1,3 +1,1 @@
-Python
-
-[Python](Notes)
+[Python](Python)
