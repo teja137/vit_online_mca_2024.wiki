@@ -2,7 +2,7 @@ VIT online MCA program - Batch 2024 August
 
 # Semester 1 Notes
 
-### - [Python](python_notes)
+###    - [Python](python_notes)
 
 ### [Database Notes](database_system_notes)
 
